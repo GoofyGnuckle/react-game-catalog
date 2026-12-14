@@ -99,4 +99,67 @@ export const games = [
       "Gra wieloosobowa, w której gracze rywalizują ze sobą na dużej mapie.",
     image: "/images/fortnite.jpg",
   },
+   {
+    id: 11,
+    title: "Cyberpunk 2077",
+    genre: "RPG",
+    price: 199.99,
+    year: 2020,
+    description: "Futurystyczna przygoda w Night City, gdzie granica między człowiekiem a maszyną się zaciera.",
+    image: "/images/cyberpunk2077.jpg"
+  },
+  {
+    id: 12,
+    title: "Uncharted 4: Kres Złodzieja",
+    genre: "Akcja",
+    price: 99.99,
+    year: 2016,
+    description: "Ostatnia wielka przygoda Nathana Drake'a w poszukiwaniu legendarnego skarbu piratów.",
+    image: "/images/uncharted4.jpg"
+  },
+  {
+    id: 13,
+    title: "Big Walk",
+    genre: "Logiczna",
+    price: 129.99,
+    year: 2025,
+    description: "Kooperacyjna gra o eksploracji i wspinaczce od twórców Untitled Goose Game.",
+    image: "/images/bigwalk.jpg"
+  },
+  {
+    id: 14,
+    title: "Forza Horizon 5",
+    genre: "Wyścigi",
+    price: 199.99,
+    year: 2021,
+    description: "Otwarta gra wyścigowa osadzona w malowniczej Meksykanie, pełna szybkich samochodów.",
+    image: "/images/forzaforizon5.jpg"
+  },
+  {
+    id: 15,
+    title: "Resident Evil 4 Remake",
+    genre: "Horror",
+    price: 219.99,
+    year: 2023,
+    description: "Odświeżona wersja klasyka gatunku. Leon Kennedy walczy z zainfekowanymi mieszkańcami wioski.",
+    image: "/images/residentevil4.jpg"
+  },
+  {
+    id: 16,
+    title: "Minecraft",
+    genre: "Sandbox",
+    price: 99.99,
+    year: 2011,
+    description: "Kultowa gra o budowaniu i przetrwaniu w świecie złożonym z bloków.",
+    image: "/images/minecraft.jpg"
+  },
+  {
+    id: 17,
+    title: "Star Wars Jedi: Fallen Order",
+    genre: "Akcja",
+    price: 149.99,
+    year: 2019,
+    description: "Wciel się w młodego Padawana Cala Kestisa i uciekaj przed Inkwizycją w uniwersum Gwiezdnych Wojen.",
+    image: "/images/starwarsjedifallenorder.jpg"
+  }
 ];
