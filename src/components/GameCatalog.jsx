@@ -15,15 +15,32 @@ function GameCatalog({ games }) {
   }
 
   const FILTERED_GAMES = games.filter((GAME_UNIT) =>
-     GAME_UNIT.title.toLowerCase().includes(SearchText.toLowerCase()))
+   GAME_UNIT.title.toLowerCase().includes(SearchText.toLowerCase()))
+  
+  
+  const ROW_LENGTH = 3;
+  var ROWS = [];
+
+  for (let i = 0; i < FILTERED_GAMES.length; i += ROW_LENGTH){
+    ROWS.push(FILTERED_GAMES.slice(i,i+ROW_LENGTH));
+  }
+
+  //{FILTERED_GAMES.map((GAME_UNIT) =>(<GameCard key={GAME_UNIT.id} game={GAME_UNIT}/>))}
 
   return (
     <div className="game-catalog">
       <SearchBar SearchText={SearchText} onSearchChange={OnSearchChange} />
       <div className="row game-list">
         <div className="col-12 col-md-6 col-lg-4">
-          {FILTERED_GAMES.map((GAME_UNIT) =>(<GameCard key={GAME_UNIT.id} game={GAME_UNIT}/>))}
-         
+          <table>
+          {ROWS.map((ROW,ROWINDEX) => (
+          <tr key={ROWINDEX}>
+            {ROW.map((GAME_UNIT) => (<td><GameCard key={GAME_UNIT.id} game={GAME_UNIT}/></td>))}
+          </tr> 
+          ))}
+
+
+         </table>
         </div>
       </div>
     </div>
